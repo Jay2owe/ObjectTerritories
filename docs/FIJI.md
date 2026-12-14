@@ -2,7 +2,7 @@
 
 Map neighbouring objects and their territories.
 
-[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation)
+[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation) | [Numerical results and CSV](Analysis.md)
 
 ## Install
 
@@ -38,7 +38,21 @@ Open Maps for territory labels, Objects for individual measurements and Interact
 
 Place two equal objects symmetrically in a rectangular region. Inspect the boundary between them near the midpoint. Compare with a more heavily smoothed density map.
 
+### Example output
+
+Four source and four target objects share one mask. Compare Object_Volume with Territory_Volume to distinguish the object itself from its assigned space. Neighbor_Count counts adjacent territories.
+
+| Type | Label | Object_Volume | Territory_Volume | Neighbor_Count |
+| --- | --- | --- | --- | --- |
+| Source | 1 | 192 | 2720 | 2 |
+| Source | 2 | 192 | 2560 | 3 |
+| Target | 4 | 192 | 2400 | 2 |
+
+[Reproduce this table with the practice script](Analysis.md#worked-example).
+
 ## Automation
+
+[Run a self-contained Groovy example and export measurements](Analysis.md).
 
 Open **Plugins > New > Macro** in Fiji. Replace the label titles, region path and output path with your own. Paste the command and choose **Run**.
 

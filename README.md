@@ -1,6 +1,6 @@
 # Object Territories
 
-[**Fiji guide**](docs/FIJI.md) - Map neighbouring objects and their territories. [Read results](docs/FIJI.md#read-and-save-results) | [Automation](docs/FIJI.md#automation)
+[**Fiji guide**](docs/FIJI.md) - Map neighbouring objects and their territories. [Read results](docs/FIJI.md#read-and-save-results) | [Automation](docs/FIJI.md#automation) | [Numerical results and CSV](docs/Analysis.md)
 
 [![Build](https://github.com/Jay2owe/ObjectTerritories/actions/workflows/build.yml/badge.svg)](https://github.com/Jay2owe/ObjectTerritories/actions/workflows/build.yml)
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](LICENSE)
